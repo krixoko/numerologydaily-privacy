@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://krixoko.github.io/numerologydaily-privacy/sitemap.xml
